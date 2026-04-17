@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "TrackerProj": {
+      "commandName": "Project",
+      "nativeDebugging": false,
+      "hotReloadEnabled": true
+    },
+    "Profile 1": {
+      "commandName": "Project",
+      "jsWebView2Debugging": false
+    }
+  }
+}
